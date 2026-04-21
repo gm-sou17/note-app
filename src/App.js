@@ -51,7 +51,7 @@ const App = () =>{
          
            <input   
            type='text' 
-           placeholder='enter notes '
+           placeholder='enter notes here '
 
            value={title}
            onChange={(e)=>{
